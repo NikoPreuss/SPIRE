@@ -1,0 +1,4 @@
+--algorithm spire --domain ocean --resolution 4 --k 20 --sampling 0 --start-index 150 --stop-index 155
+--algorithm spire --domain ocean --resolution 4 --k 2 --sampling 0 --start-index 150 --stop-index 155
+--algorithm spire --domain dimacs --dimacs NY --k 20 --sampling 0 --start-index 150 --stop-index 155
+--algorithm spire --domain dimacs --dimacs NY --k 2 --sampling 0 --start-index 150 --stop-index 155
