@@ -1,8 +1,34 @@
 # SPIRE: Preference-Aware Linear Path Skyline Queries for Bicriteria Networks
 
-Code for the experiments of the paper. It contains SPIRE, its variants SPIRE-E
-(preference-based embedding) and SPIRE-I (a priori preference interval), and the
-baseline BLRSC on the multigraph with one parallel edge per cost trade-off.
+Code for the experiments of the paper
+
+> Niko Preuß, Christian Beth, Patrik Thomas Michalski, Yannick Wölker, Kyriakos Mouratidis,
+> and Matthias Renz. 2027. SPIRE: Preference-Aware Linear Path Skyline Queries for Bicriteria
+> Networks. *Proc. ACM Manag. Data* 5, 1 (SIGMOD), Article 60 (February 2027).
+> https://doi.org/10.1145/3875412
+
+It contains SPIRE, its variants SPIRE-E (preference-based embedding) and SPIRE-I
+(a priori preference interval), and the baseline BLRSC on the multigraph with one
+parallel edge per cost trade-off.
+
+## Citation
+
+If you use this code, please cite the paper:
+
+```bibtex
+@article{preuss2027spire,
+  author    = {Preu{\ss}, Niko and Beth, Christian and Michalski, Patrik Thomas and
+               W{\"o}lker, Yannick and Mouratidis, Kyriakos and Renz, Matthias},
+  title     = {{SPIRE}: Preference-Aware Linear Path Skyline Queries for Bicriteria Networks},
+  journal   = {Proceedings of the ACM on Management of Data},
+  volume    = {5},
+  number    = {1},
+  articleno = {60},
+  month     = feb,
+  year      = {2027},
+  doi       = {10.1145/3875412}
+}
+```
 
 ## Layout
 
